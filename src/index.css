@@ -1,0 +1,110 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #2c2c54);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+
+.game {
+  display: flex;
+  gap: 40px;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+
+.game-board {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.status {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #00f5d4;
+}
+
+
+.board-row {
+  display: flex;
+}
+
+
+.square {
+  width: 80px;
+  height: 80px;
+  margin: 5px;
+  font-size: 28px;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: linear-gradient(145deg, #2a2a40, #1a1a2e);
+  color: white;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+
+.square:hover {
+  transform: scale(1.05);
+  background: #3a3a5c;
+}
+
+
+.square:active {
+  transform: scale(0.95);
+}
+
+
+.square:has(:contains("X")) {
+  color: #ff4d6d;
+}
+
+.square:has(:contains("O")) {
+  color: #4cc9f0;
+}
+
+
+.game-info {
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.game-info ol {
+  padding-left: 0;
+  list-style: none;
+}
+
+.game-info li {
+  margin-bottom: 10px;
+}
+
+
+.game-info button {
+  width: 100%;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: #3a3a5c;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.game-info button:hover {
+  background: #5a5a8c;
+}
